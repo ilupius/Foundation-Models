@@ -1,0 +1,21 @@
+# --- lõi (đủ để chạy ARIMA + Seasonal Naive + phân tích + biểu đồ) ---
+numpy
+pandas
+matplotlib
+scipy
+statsmodels
+jinja2          # tô màu ô tốt nhất trong bảng
+jupyter
+ipykernel
+
+# --- mô hình nền tảng (cần GPU để chạy nhanh) ---
+torch
+huggingface_hub
+gluonts[torch]                                                    # Lag-Llama
+chronos-forecasting @ git+https://github.com/amazon-science/chronos-forecasting.git
+timesfm[torch]                                                    # TimesFM (API thay đổi theo phiên bản)
+nixtla                                                            # chỉ cần nếu dùng TimeGPT (tùy chọn)
+
+# Lag-Llama không có trên PyPI: clone repo vào thư mục dự án rồi tải checkpoint (xem README):
+#   git clone https://github.com/time-series-foundation-models/lag-llama
+#   pip install -r lag-llama/requirements.txt
